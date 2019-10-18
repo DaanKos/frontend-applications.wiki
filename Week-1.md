@@ -28,3 +28,5 @@ SELECT ?cho ?date ?title ?pic WHERE {
 `
 
 Hiermee haal ik 50 objecten op waarbij een foto beschikbaar is, de titel beschikbaar is (in het nederlands) en het jaar van creatie. Het jaar van creatie gaat door verschillende filters om te voorkomen dat er resultaten in zitten die niet bestaan uit één jaartal. De strings die "voor", "-" en "eeuw" bevatten zullen niet voorkomen in de resultaten.
+
+Op het moment van schrijven weet ik de 50 objecten in mijn console te vertonen, de volgende stap is om deze objecten te gebruiken in het creëren van componenten.

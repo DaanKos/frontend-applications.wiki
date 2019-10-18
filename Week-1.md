@@ -79,3 +79,5 @@ Later, met de hulp van mijn groepsgenoten, heb ik al een paar aanpassingen aan m
 Ik ben ook meerdere problemen tegengekomen. Ik wil alleen objecten ophalen, en geen foto's. Zo wil ik de gebruiker niet 2 foto's voorschotelen, aangezien het antwoorden op vragen als "Welk object is ouder?" bij 2 foto's niet erg leuk is. Ik wil dus alleen fysieke objecten naast elkaar zetten, maar ik weet nog niet hoe ik dit in mijn query moet verwerken. Ik heb in de #tech-track aangegeven dat ik tegen dit probleem ben aangelopen, misschien dat iemand anders weet hoe dit moet. Ondertussen ben ik zelf ook hard op zoek naar een manier waarop ik dit kan realiseren.
 
 Als ik alleen de objecten heb, wil ik ook bepaalde objecttypen niet weergeven, denk aan bijv. Munten, waar vaak een jaartal op staat.
+
+Wel is het gelukt om data op te halen vanuit de database met SPARQL. Ik heb de data in mijn React applicatie verwerkt door de titels van de entries te plaatsen als Todo Items in de TodoList applicatie. Ik weet nu dus hoe ik de data in mijn app verwerk, hier kan ik maandag mee verder gaan.

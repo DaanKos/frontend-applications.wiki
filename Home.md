@@ -4,7 +4,7 @@ In deze wiki kun je teruglezen hoe ik deze applicatie heb ontwikkeld, de stappen
 
 ## Logboek
 ### [Week 1](https://github.com/DaanKos/frontend-applications/wiki/Week-1)
-### [Week 1](https://github.com/DaanKos/frontend-applications/wiki/Week-2)
+### [Week 2](https://github.com/DaanKos/frontend-applications/wiki/Week-2)
 
 ***
 

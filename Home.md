@@ -9,6 +9,6 @@ In deze wiki kun je lezen hoe ik deze applicatie heb ontwikkeld, de stappen die 
 
 
 ## Onderdelen van de applicatie
-* ### React
-* ### SPARQL query
+* ### [React](https://github.com/DaanKos/frontend-applications/wiki/React)
+* ### [SPARQL query](https://github.com/DaanKos/frontend-applications/wiki/SPARQL-query)
 

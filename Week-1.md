@@ -46,27 +46,23 @@ SELECT ?cho ?date ?title ?pic WHERE {
  FILTER (!regex(?date, "-"))
  FILTER (!regex(?date, "eeuw"))
  FILTER langMatches(lang(?title), "ned")
- } LIMIT 50```
+ } LIMIT 50
+```
 
 Hiermee haal ik 50 objecten op waarbij een foto beschikbaar is, de titel beschikbaar is (in het nederlands) en het jaar van creatie. Het jaar van creatie gaat door verschillende filters om te voorkomen dat er resultaten in zitten die niet bestaan uit één jaartal. De strings die "voor", "-" en "eeuw" bevatten zullen niet voorkomen in de resultaten.
 
 Later, met de hulp van mijn groepsgenoten, heb ik al een paar aanpassingen aan mijn query gedaan.
 
-`SELECT ?cho ?date ?title ?type ?pic WHERE {`
-
-`?cho dc:title ?title .`
-
-`?cho dct:created ?date .`
-
-`?cho edm:isShownBy ?pic .`
-
-`?cho dc:type ?type .`
-
-`FILTER (xsd:integer(?date))`
-
-`FILTER langMatches(lang(?title), "ned")`
-
-`} LIMIT 250`
+```
+SELECT ?cho ?date ?title ?type ?pic WHERE {
+?cho dc:title ?title .
+?cho dct:created ?date .
+?cho edm:isShownBy ?pic .
+?cho dc:type ?type .
+FILTER (xsd:integer(?date))
+FILTER langMatches(lang(?title), "ned")
+} LIMIT 250
+```
 
 Ik ben ook meerdere problemen tegengekomen. Ik wil alleen objecten ophalen, en geen foto's. Zo wil ik de gebruiker niet 2 foto's voorschotelen, aangezien het antwoorden op vragen als "Welk object is ouder?" bij 2 foto's niet erg leuk is. Ik wil dus alleen fysieke objecten naast elkaar zetten, maar ik weet nog niet hoe ik dit in mijn query moet verwerken. Ik heb in de #tech-track aangegeven dat ik tegen dit probleem ben aangelopen, misschien dat iemand anders weet hoe dit moet. Ondertussen ben ik zelf ook hard op zoek naar een manier waarop ik dit kan realiseren.
 

@@ -17,3 +17,7 @@ Op deze manier kun je een gestructureerde site maken terwijl je tijd bespaard.
 ### Wat zijn de nadelen van een framework/react?
 De meeste frameworks, dus ook React, worden in hun totaliteit geladen wanneer een gebruiker jouw site bezoekt. Wanneer jij maar bepaalde onderdelen van dat framework gebruikt, worden er dus ook onnodige bestanden opgehaald wat jouw site langzamer maakt. Sommige frameworks, zoals Svelte, laden alleen de onderdelen van Svelte in die daadwerkelijk gebruikt worden.
 Verder zijn frameworks soms gewoon onnodig. Wanneer jij een simpele one-pager hebt waar weinig met dynamische data/interactie wordt gedaan, is het onnodig om een framework te gebruiken.
+
+## Mijn ervaring met React
+In het begin had ik erg veel moeite met het begrijpen van React en de gebruikte syntax.
+Er wordt geschreven in JSX, waardoor je sommige aangeleerde HTML standaarden niet kunt gebruiken.

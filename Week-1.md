@@ -37,24 +37,16 @@ Helaas heb ik op donderdag niet zo veel werk kunnen doen als ik gehoopt had door
 ## Vrijdag
 Op vrijdag ben ik begonnen met het verwerken van de SPARQL query's in mijn React app. Ik heb een eerste request geschreven die voor nu voldoet aan mijn wensen, maar in de loop van het proces zal ik hier de nodige aanpassingen aan maken.
 
-
-`SELECT ?cho ?date ?title ?pic WHERE {`
-
-`?cho dc:title ?title .`
-
-`?cho dct:created ?date .`
-
-`?cho edm:isShownBy ?pic .`
-
- `FILTER (!regex(?date, "voor"))`
-
- `FILTER (!regex(?date, "-"))`
-
- `FILTER (!regex(?date, "eeuw"))`
-
- `FILTER langMatches(lang(?title), "ned")`
-
-`} LIMIT 50`
+```
+SELECT ?cho ?date ?title ?pic WHERE {
+?cho dc:title ?title .
+?cho dct:created ?date .
+?cho edm:isShownBy ?pic .
+ FILTER (!regex(?date, "voor"))
+ FILTER (!regex(?date, "-"))
+ FILTER (!regex(?date, "eeuw"))
+ FILTER langMatches(lang(?title), "ned")
+ } LIMIT 50```
 
 Hiermee haal ik 50 objecten op waarbij een foto beschikbaar is, de titel beschikbaar is (in het nederlands) en het jaar van creatie. Het jaar van creatie gaat door verschillende filters om te voorkomen dat er resultaten in zitten die niet bestaan uit één jaartal. De strings die "voor", "-" en "eeuw" bevatten zullen niet voorkomen in de resultaten.
 

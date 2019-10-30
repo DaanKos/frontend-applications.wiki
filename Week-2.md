@@ -10,9 +10,6 @@ Ik heb direct contact gehad met Ivo over mijn query, naast het feit dat hij een 
 Ook heb ik nagedacht over hoe ik mijn concept technisch uit kan werken, ik wil dat het spel zo willekeurig mogelijk is. Hiervoor ben ik bij Laurens geweest, die mij heeft aangeraden om randomization toe te passen in mijn array.
 Verder heb ik een .gitignore toegevoegd die voorkomt dat ik iedere keer node_modules push wanneer ik changes push.
 
-## Dinsdag
-De dinsdag begon met een college over Frameworks. Veel van de informatie die werd verteld had ik al meegekregen uit artikelen en andere colleges, maar het is wel fijn om weer even opgefrist te word.
-
 Verder heb ik maandag de stap gezet waarin ik alle componenten die ik aan de hand van de tutorial heb gemaakt, heb uitgecomment. Als vervolgstap heb ik nieuwe componenten aangemaakt die bij mijn concept passen. Door de oude componenten niet helemaal heb verwijderd, kan ik nog wel kijken naar de structuur en hier leer uit trekken wanneer dat nodig is.
 
 ## Dinsdag
@@ -21,3 +18,8 @@ Dinsdag heb ik in de ochtend gewerkt aan het bijwerken van de READme en Wiki van
 Na het gastcollege bleven Sjoerd en Frank nog even hangen om studenten te helpen met dingen waar ze tegenaan liepen. Sjoerd heeft mij geholpen met het opzetten van een basis voor de functionaliteit van mijn applicatie!
 
 Op dinsdagmiddag hebben we een peer review gehad waarbij werd gekeken naar het proces so far, en waar ik de laatste paar dagen op moet focussen.
+
+## Woensdag
+De woensdag begon met een college over Frameworks. Veel van de informatie die werd verteld had ik al meegekregen uit artikelen en andere colleges, maar het is wel fijn om weer even opgefrist te word.
+
+Woensdag was Ivo aanwezig, en samen met hem ben ik nog aan het sleutelen geweest aan mijn SPARQL Query. Ik was hiervoor nog niet helemaal tevreden met mijn query, en wilde de woensdag toch echt definitief klaar zijn met de query zodat ik de laatste uurtjes kan focussen op het afronden van de applicatie in React.

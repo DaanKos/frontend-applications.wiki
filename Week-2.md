@@ -10,6 +10,9 @@ Ik heb direct contact gehad met Ivo over mijn query, naast het feit dat hij een 
 Ook heb ik nagedacht over hoe ik mijn concept technisch uit kan werken, ik wil dat het spel zo willekeurig mogelijk is. Hiervoor ben ik bij Laurens geweest, die mij heeft aangeraden om randomization toe te passen in mijn array.
 Verder heb ik een .gitignore toegevoegd die voorkomt dat ik iedere keer node_modules push wanneer ik changes push.
 
+## Dinsdag
+De dinsdag begon met een college over Frameworks. Veel van de informatie die werd verteld had ik al meegekregen uit artikelen en andere colleges, maar het is wel fijn om weer even opgefrist te word.
+
 Verder heb ik maandag de stap gezet waarin ik alle componenten die ik aan de hand van de tutorial heb gemaakt, heb uitgecomment. Als vervolgstap heb ik nieuwe componenten aangemaakt die bij mijn concept passen. Door de oude componenten niet helemaal heb verwijderd, kan ik nog wel kijken naar de structuur en hier leer uit trekken wanneer dat nodig is.
 
 ## Dinsdag

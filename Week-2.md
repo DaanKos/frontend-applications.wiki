@@ -17,7 +17,7 @@ Dinsdag heb ik in de ochtend gewerkt aan het bijwerken van de READme en Wiki van
 
 Na het gastcollege bleven Sjoerd en Frank nog even hangen om studenten te helpen met dingen waar ze tegenaan liepen. Sjoerd heeft mij geholpen met het opzetten van een basis voor de functionaliteit van mijn applicatie!
 
-Op dinsdagmiddag hebben we een peer review gehad waarbij werd gekeken naar het proces so far, en waar ik de laatste paar dagen op moet focussen.
+Op dinsdagmiddag hebben we een peer review gehad waarbij werd gekeken naar het proces so far, en waar ik de laatste paar dagen op moet focussen. Hiervoor hebben 2 andere studenten gezamenlijk naar mijn repo gekeken en issues achter gelaten.
 
 ## Woensdag
 De woensdag begon met een college over Frameworks. Veel van de informatie die werd verteld had ik al meegekregen uit artikelen en andere colleges, maar het is wel fijn om weer even opgefrist te word.

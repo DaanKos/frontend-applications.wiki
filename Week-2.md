@@ -44,3 +44,5 @@ FILTER langMatches(lang(?title), "ned")
 ?type skos:prefLabel ?typeLabel .
 } LIMIT 1000
 ```
+
+Ik ga verder op deze query in bij de [SPARQL Query pagina](https://github.com/DaanKos/frontend-applications/wiki/SPARQL-Query)

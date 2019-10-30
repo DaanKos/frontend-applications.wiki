@@ -45,4 +45,8 @@ FILTER langMatches(lang(?title), "ned")
 } LIMIT 1000
 ```
 
-Ik ga verder op deze query in bij de [SPARQL Query pagina](https://github.com/DaanKos/frontend-applications/wiki/SPARQL-Query)
+Ik ga verder op deze query in bij de [SPARQL Query pagina](https://github.com/DaanKos/frontend-applications/wiki/SPARQL-query).
+
+Ook ben ik op woensdag bezig geweest met het verbeteren van de performance van mijn applicatie. In de huidige versie wordt er iedere keer weer opnieuw gefetched wanneer de gebruiker een volgende vraag opvraagt. Eigenlijk wil ik maar 1 keer fetchen, en daarna nieuwe objecten aan de gebruiker weergeven door ze uit deze eenmalig gefetchte data te halen.
+
+Met de hulp van Robert heb ik hier een eerste stap in kunnen zetten, maar ik loop nu nog tegen het probleem aan dat de oude elementen nog blijven staan.

@@ -23,3 +23,24 @@ Op dinsdagmiddag hebben we een peer review gehad waarbij werd gekeken naar het p
 De woensdag begon met een college over Frameworks. Veel van de informatie die werd verteld had ik al meegekregen uit artikelen en andere colleges, maar het is wel fijn om weer even opgefrist te word.
 
 Woensdag was Ivo aanwezig, en samen met hem ben ik nog aan het sleutelen geweest aan mijn SPARQL Query. Ik was hiervoor nog niet helemaal tevreden met mijn query, en wilde de woensdag toch echt definitief klaar zijn met de query zodat ik de laatste uurtjes kan focussen op het afronden van de applicatie in React.
+
+Zo ben ik uiteindelijk op mijn (voorlopig) definitieve SPARQL Query gekomen
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+SELECT * WHERE {
+<https://hdl.handle.net/20.500.11840/termmaster14188> skos:narrower* ?type .
+?cho dc:title ?title .
+?cho dct:created ?date .
+BIND (xsd:gYear(?date) AS ?year)
+FILTER (?year > xsd:gYear("1500"))
+?cho edm:isShownBy ?pic .
+?cho edm:object ?type .
+FILTER langMatches(lang(?title), "ned")
+?type skos:prefLabel ?typeLabel .
+} LIMIT 1000
+```

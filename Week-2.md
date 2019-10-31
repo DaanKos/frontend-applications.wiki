@@ -55,3 +55,15 @@ Met de hulp van Robert heb ik hier een eerste stap in kunnen zetten, maar ik loo
 
 ## Donderdag
 Op donderdag heb ik gefocust op het afmaken van de functionaliteiten van de game.
+
+Het probleem dat gisteren op kwam (dat oude elementen bleven staan) heb ik weten op te lossen.
+
+Ik merk dat ik React al een stuk beter begrijp, en het denken in "React logica" minder moeite kost.
+
+Ik heb meerdere functies geschreven die samen voor de functionaliteit van de game zorgen. Hierin maak ik onderscheid tussen het geven van een juist antwoord en een onjuist antwoord. In principe loopt het proces als volgt.
+
+### Laden van de pagina
+* De SPARQL request wordt afgevuurd, er worden 1000 items die onder de categorie "Houders" staan uit de database gehaald (de voorwaarden bij deze SPARQL request zijn te lezen in de READme en de SPARQL query pagina)
+* De opgehaalde data wordt gefilterd, in theorie zouden er geen objecten in de data moeten staan met het zelfde jaar van creatie
+* De gefilterde data wordt nogmaals gefilterd, objecten waarvan de afbeelding de "This image is protected by copyright" afbeelding is, worden verwijderd.
+* Deze data wordt gepushed naar de state in de vorm van een array

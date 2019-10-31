@@ -8,6 +8,8 @@ Ik heb veel iteraties gemaakt in mijn SPARQL query, een paar van deze iteraties 
 
 Op deze pagina zal ik mijn uiteindelijke SPARQL query toe lichten.
 
+
+## De query
 De SPARQL query die ik in mijn applicatie gebruik is als volgt:
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -28,3 +30,23 @@ FILTER langMatches(lang(?title), "ned")
 ?type skos:prefLabel ?typeLabel .
 } LIMIT 1000
 ```
+
+
+## Breakdown
+
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+```
+
+Hier worden prefixes vastgesteld, deze prefixes zijn aangeleverd door Ivo en zorgen ervoor dat ik mijn query op een overzichtelijke manier kan samenstellen.
+
+```
+<https://hdl.handle.net/20.500.11840/termmaster14188> skos:narrower* ?type .
+```
+
+Hier stel ik vast dat ik alleen objecten uit de categorie "houders" wil ophalen. Door een andere link/termmaster te gebruiken zou ik objecten uit andere categorieën kunnen halen.

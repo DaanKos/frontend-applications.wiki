@@ -52,3 +52,21 @@ Hier worden prefixes vastgesteld, deze prefixes zijn aangeleverd door Ivo en zor
 ```
 
 Hier stel ik vast dat ik alleen objecten uit de categorie "houders" wil ophalen. Door een andere link/termmaster te gebruiken zou ik objecten uit andere categorieën kunnen halen.
+
+```
+?cho dc:title ?title .
+```
+
+Hier geef ik aan dat ik de titels van de objecten op wil halen
+
+```
+?cho dct:created ?date .
+BIND (xsd:gYear(?date) AS ?year)
+FILTER (?year > xsd:gYear("1500"))
+```
+
+Hier geef ik aan dat ik de datums van de objecten wil ophalen. Dit gebeurt in allerlei verschillende vormen, bijv. "20ste eeuw", "voor 1950", "1800 - 1900" etc. Niet alle data die ik op deze manier binnenhaal is bruikbaar in mijn concept dus ga ik hier wat filteren...
+
+Ik wil in mijn resultaten alleen jaartallen van 4 tekens, dus in de tweede regel geef ik aan dat de opgehaalde data voor de datums moet voldoen aan een voorwaarde; het moet gestructureerd zijn als jaartal (bijv. "1876").
+
+Daarna stel ik een filter in dat alle jaartallen van een jaar later dan 1500 komen, om de groep objecten wat specifieker te maken.

@@ -109,3 +109,5 @@ LIMIT 1000
 Als laatste geef ik aan dat ik 1000 objecten op wil halen, dit is ook simpel aan te passen mocht ik graag meer dan 1000 objecten ophalen.
 
 ***
+
+Het fijne aan de manier waarop SPARQL werkt is dat de objecten die je ophaalt aan alle voorwaarden moeten voldoen. Als een object bijv. geen link naar een afbeelding van het object heeft, zal hij ook niet in de resultaten verschijnen. Het is fijn dat je deze zekerheid hebt, zo kan ik zonder zorgen met de data aan de slag gaan.

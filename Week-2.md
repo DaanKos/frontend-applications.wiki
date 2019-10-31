@@ -85,7 +85,7 @@ De CurrentScore waarde blijft beschikbaar zolang de browser niet gesloten wordt,
 Dit proces kan heel vaak worden herhaald, tot de volledige "objects" array leeg is.
 
 Er zijn wel nog wat bugs aanwezig, deze krijg ik helaas niet opgelost voor de deadline van morgen:
-* Stap 2 bij het laden van de pagina, werkt niet perfect. Er worden wel veel items verwijderd, maar toch blijven er wat objecten in de array die hetzelfde jaar van creatie hebben. Wanneer deze 2 naast elkaar komen te staan ontstaat er een onmogelijke vraag.
+* Stap 2 bij het laden van de pagina, werkt niet perfect. Er worden wel veel items verwijderd, maar toch blijven er wat objecten in de array die hetzelfde jaar van creatie hebben. Wanneer deze 2 naast elkaar komen te staan ontstaat er een onmogelijke vraag. Om dit op te vangen wordt het antwoord bij deze vraag altijd als goed gerekend.
 * De gebruiker kan vals spelen door de pagina te refreshen, door te refreshen komen er 2 nieuwe objecten in "selectedobjects".
 * Heel zelden komt het voor dat er 2 identieke objecten naast elkaar komen te staan, wat er ook voor zorgt dat de vraag onmogelijk te beantwoorden is.
 * De styling is niet optimaal, wanneer het jaartal en de link (voor meer info over het object) zichtbaar worden is er geen soepele transitie zichtbaar.

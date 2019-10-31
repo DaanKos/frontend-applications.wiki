@@ -45,6 +45,8 @@ PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 
 Hier worden prefixes vastgesteld, deze prefixes zijn aangeleverd door Ivo en zorgen ervoor dat ik mijn query op een overzichtelijke manier kan samenstellen.
 
+***
+
 ```
 <https://hdl.handle.net/20.500.11840/termmaster14188> skos:narrower* ?type .
 ```

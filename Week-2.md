@@ -47,6 +47,8 @@ FILTER langMatches(lang(?title), "ned")
 
 Ik ga verder op deze query in bij de [SPARQL Query pagina](https://github.com/DaanKos/frontend-applications/wiki/SPARQL-query).
 
+Bij het kiezen voor deze query heb ik mijn concept specifieker gemaakt. Waar voorheen objecten werden ingeladen uit allerlei verschillende categorieen, worden ze nu ingeladen uit de categorie "Houders". In deze categorie staan dus objecten als schalen, kaarshouders, buidels etc. Door voor een specifieke categorie te kiezen, komen er geen "foto's", "negatieven" etc. meer voor in het spel, wat het spel een stuk leuker maakt. Wel is de groep objecten wat kleiner, waardoor de kans dat sommige objecten vaker terugkomen wat groter is dan eerst. Ik vind het voordeel in dit geval groter dan het nadeel.
+
 Ook ben ik op woensdag bezig geweest met het verbeteren van de performance van mijn applicatie. In de huidige versie wordt er iedere keer weer opnieuw gefetched wanneer de gebruiker een volgende vraag opvraagt. Eigenlijk wil ik maar 1 keer fetchen, en daarna nieuwe objecten aan de gebruiker weergeven door ze uit deze eenmalig gefetchte data te halen.
 
 Met de hulp van Robert heb ik hier een eerste stap in kunnen zetten, maar ik loop nu nog tegen het probleem aan dat de oude elementen nog blijven staan.

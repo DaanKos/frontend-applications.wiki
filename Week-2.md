@@ -63,7 +63,30 @@ Ik merk dat ik React al een stuk beter begrijp, en het denken in "React logica" 
 Ik heb meerdere functies geschreven die samen voor de functionaliteit van de game zorgen. Hierin maak ik onderscheid tussen het geven van een juist antwoord en een onjuist antwoord. In principe loopt het proces als volgt.
 
 ### Laden van de pagina
-1. De SPARQL request wordt afgevuurd, er worden 1000 items die onder de categorie "Houders" staan uit de database gehaald (de voorwaarden bij deze SPARQL request zijn te lezen in de READme en de SPARQL query pagina)
-2. De opgehaalde data wordt gefilterd, in theorie zouden er geen objecten in de data moeten staan met het zelfde jaar van creatie
+1. De SPARQL request wordt afgevuurd, er worden 1000 items die onder de categorie "Houders" staan uit de database gehaald (de voorwaarden bij deze SPARQL request zijn te lezen in de READme en de SPARQL query pagina).
+2. De opgehaalde data wordt gefilterd, in theorie zouden er geen objecten in de data moeten staan met het zelfde jaar van creatie.
 3. De gefilterde data wordt nogmaals gefilterd, objecten waarvan de afbeelding de "This image is protected by copyright" afbeelding is, worden verwijderd.
-4. Deze data wordt gepushed naar de state in de vorm van een array
+4. De volgorde van de data wordt gerandomized.
+5. Deze data wordt gepushed naar de state in de vorm van een array genaamd "objects".
+6. 2 objecten uit de array "objects" worden gepushed naar "selectedobjects"
+7. De 2 gepushde objecten worden uit de "objects" array verwijderd
+8. Deze 2 objecten worden als componenten ingeladen en naast elkaar gezet
+
+### Spelen van de game
+1. De gebruiker klikt bij een van de 2 objecten op de "Dit object is ouder!" knop
+2. Er wordt een vergelijk functie afgevuurd, hier wordt het jaar van creatie van het geselecteerde object vergeleken met het jaar van creatie van het andere object
+3. Wanneer de gebruiker het oudere object heeft gekozen, wordt de "rightAnswerGiven" functie afgevuurd. Koos de gebruiker het nieuwere object, dan wordt de "wrongAnswerGiven" functie afgevuurd.
+4. Bij "rightAnswerGiven" wordt de CurrentScore, binnen sessionStorage, met 1 verhoogd. Is de CurrentScore groter dan de HighScore die in localStorage staat, dan wordt de waarde van CurrentScore in de localStorage gezet als HighScore. De tekst onder de 2 objecten geeft aan dat je het juiste antwoord gaf. Hierna worden de "Dit object is ouder!" knoppen gedisabled, en wordt de "Volgende vraag" knop enabled.
+5. Bij "wrongAnswerGiven" wordt de CurrentScore teruggezet naar 0. De tekst onder de 2 objecten geeft aan dat je het foute antwoord gaf. Hierna worden de "Dit object is ouder!" knoppen gedisabled, en wordt de "Volgende vraag" knop enabled.
+6. Nu de "Volgende vraag" button enabled is, wordt er gewacht tot de gebruiker er op klikt. Wanneer de gebruiker op de knop drukt, worden er 2 nieuwe objecten naar "selectedobjects" gestuurd (stap 6 tm/ 8 van "Laden van de pagina" worden herhaald)
+
+De CurrentScore waarde blijft beschikbaar zolang de browser niet gesloten wordt, dus wanneer de pagina per ongeluk gerefreshed wordt is dit geen probleem. De HighScore blijft beschikbaar tot de gebruiker zelf een keer de localStorage leegt.
+
+Dit proces kan heel vaak worden herhaald, tot de volledige "objects" array leeg is.
+
+Er zijn wel nog wat bugs aanwezig, deze krijg ik helaas niet opgelost voor de deadline van morgen:
+* Stap 2 bij het laden van de pagina, werkt niet perfect. Er worden wel veel items verwijderd, maar toch blijven er wat objecten in de array die hetzelfde jaar van creatie hebben. Wanneer deze 2 naast elkaar komen te staan ontstaat er een onmogelijke vraag.
+* De gebruiker kan vals spelen door de pagina te refreshen, door te refreshen komen er 2 nieuwe objecten in "selectedobjects".
+* Heel zelden komt het voor dat er 2 identieke objecten naast elkaar komen te staan, wat er ook voor zorgt dat de vraag onmogelijk te beantwoorden is.
+* De styling is niet optimaal, wanneer het jaartal en de link (voor meer info over het object) zichtbaar worden is er geen soepele transitie zichtbaar.
+* Sommige objecten hebben het jaar van creatie in de titel staan, dit is een probleem van de data. Mochten er 2 objecten naast elkaar komen te staan waarbij het jaar van creatie in de titel staat, is de vraag erg simpel.

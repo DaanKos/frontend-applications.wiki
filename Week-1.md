@@ -5,9 +5,9 @@ Op maandag ben ik bij het Tropenmuseum geweest.
 
 Hier is de overkoepelende opdracht gepitcht door Cindy Zalm.
 
-Ik zal de aankomende weken te werk gaan voor het Nationaal Musea van Wereldkunde, ookwel het NMVW. Het NMVW heeft een gigantische collectie, maar er is maar een klein gedeelte van deze collectie die tentoon wordt gesteld in een van de musea van het NMVW. De rest van de collectie is online zichtbaar, maar hier komen niet veel mensen op af. De website waarop de collectie zichtbaar is, is vooral gericht op mensen die al weten wat ze zoeken. Aan ons de opdracht om de site/collectie aantrekkelijk te maken voor een grotere doelgroep en dus ook voor mensen die niet zo goed weten wat ze zoeken.
+Ik zal de aankomende weken te werk gaan voor het Nationaal Museum van Wereldculturen, ookwel het NMVW. Het NMVW heeft een gigantische collectie, maar er is maar een klein gedeelte van deze collectie die tentoon wordt gesteld in een van de musea van het NMVW. De rest van de collectie is online zichtbaar, maar hier komen niet veel mensen op af. De website waarop de collectie zichtbaar is, is vooral gericht op mensen die al weten wat ze zoeken. Aan ons de opdracht om de site/collectie aantrekkelijk te maken voor een grotere doelgroep en dus ook voor mensen die niet zo goed weten wat ze zoeken.
 
-Ook heb ik informatie gekregen over het gebruik van de database van het Nationaal Musea van Wereldculturen. Ik heb de basics van de opzet van SPARQL geleerd, later deze week zal ik hier meer over leren wanneer Ivo Zandhuis een presentatie komt geven.
+Ook heb ik informatie gekregen over het gebruik van de database van het Nationaal Museum van Wereldculturen. Ik heb de basics van de opzet van SPARQL geleerd, later deze week zal ik hier meer over leren wanneer Ivo Zandhuis een presentatie komt geven.
 
 ## Dinsdag
 Op dinsdag ben ik begonnen met het ontwikkelen van een concept en heb ik een keuze gemaakt voor een framework. Ik heb voor het React framework gekozen.

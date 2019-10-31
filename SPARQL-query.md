@@ -53,11 +53,15 @@ Hier worden prefixes vastgesteld, deze prefixes zijn aangeleverd door Ivo en zor
 
 Hier stel ik vast dat ik alleen objecten uit de categorie "houders" wil ophalen. Door een andere link/termmaster te gebruiken zou ik objecten uit andere categorieën kunnen halen.
 
+***
+
 ```
 ?cho dc:title ?title .
 ```
 
-Hier geef ik aan dat ik de titels van de objecten op wil halen
+Hier geef ik aan dat ik de titels van de objecten op wil halen.
+
+***
 
 ```
 ?cho dct:created ?date .
@@ -70,3 +74,38 @@ Hier geef ik aan dat ik de datums van de objecten wil ophalen. Dit gebeurt in al
 Ik wil in mijn resultaten alleen jaartallen van 4 tekens, dus in de tweede regel geef ik aan dat de opgehaalde data voor de datums moet voldoen aan een voorwaarde; het moet gestructureerd zijn als jaartal (bijv. "1876").
 
 Daarna stel ik een filter in dat alle jaartallen van een jaar later dan 1500 komen, om de groep objecten wat specifieker te maken.
+
+***
+
+```
+?cho edm:isShownBy ?pic .
+?cho edm:object ?type .
+```
+
+Hier geef ik aan dat ik ook de link van de afbeelding van het object wil ophalen, maar ook dat ik het object type wil ophalen.
+
+***
+
+```
+FILTER langMatches(lang(?title), "ned")
+```
+
+Hier geef ik aan dat de taal waarin de titel geschreven is, Nederlands moet zijn.
+
+***
+
+```
+?type skos:prefLabel ?typeLabel .
+```
+
+Hier geef ik aan dat ik van het type graag het label wil weten, hierin staat de naam van het type in tekst beschreven.
+
+***
+
+```
+LIMIT 1000
+```
+
+Als laatste geef ik aan dat ik 1000 objecten op wil halen, dit is ook simpel aan te passen mocht ik graag meer dan 1000 objecten ophalen.
+
+***

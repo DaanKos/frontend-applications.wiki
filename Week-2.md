@@ -52,3 +52,6 @@ Bij het kiezen voor deze query heb ik mijn concept specifieker gemaakt. Waar voo
 Ook ben ik op woensdag bezig geweest met het verbeteren van de performance van mijn applicatie. In de huidige versie wordt er iedere keer weer opnieuw gefetched wanneer de gebruiker een volgende vraag opvraagt. Eigenlijk wil ik maar 1 keer fetchen, en daarna nieuwe objecten aan de gebruiker weergeven door ze uit deze eenmalig gefetchte data te halen.
 
 Met de hulp van Robert heb ik hier een eerste stap in kunnen zetten, maar ik loop nu nog tegen het probleem aan dat de oude elementen nog blijven staan.
+
+## Donderdag
+Op donderdag heb ik gefocust op het afmaken van de functionaliteiten van de game.

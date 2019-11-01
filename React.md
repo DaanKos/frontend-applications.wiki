@@ -1,6 +1,6 @@
 # React
 
-achtergrond, gebruik, voor en nadelen, jouw ervaringen
+gebruik, jouw ervaringen
 
 Voor dit project heb ik gebruik gemaakt van het React framework.
 
@@ -21,20 +21,20 @@ Een framework versimpelt het proces van het weergeven van data in de DOM, zo kun
 Door de opzet van frameworks wordt eigenlijk alle content van de website opgehaald zonder dat je hiervoor naar een andere pagina hoeft te navigeren. De content is er dus al, en wordt alleen verborgen of getoond, wat er voor zorgt dat je website of web app erg snel aanvoelt voor de gebruiker.
 
 ### Wat zijn de voordelen van React?
-React maakt gebruik van een virtual DOM en een real DOM. De virtual DOM is een kopie van de real DOM. Wanneer er iets veranderen moet binnen de pagina, bijv. omdat er nieuwe data wordt ontvangen of de gebruiker een actie onderneemt, wordt deze wijziging doorgevoerd in de virtual DOM. Direct daarna wordt de virtual DOM vergeleken met de real DOM. De verschillen tussen de content in de virtual en real DOM kunnen op deze manier worden vastgesteld. Nu de verschillen duidelijk zijn, worden alleen de elementen waar iets aan veranderd is geüpdatet in de real DOM, wat dus betekent dat de pagina niet helemaal opnieuw opgebouwd hoeft te worden, alleen de elementen waar wijzigingen in zijn doorgevoerd.
+* React maakt gebruik van een virtual DOM en een real DOM. De virtual DOM is een kopie van de real DOM. Wanneer er iets veranderen moet binnen de pagina, bijv. omdat er nieuwe data wordt ontvangen of de gebruiker een actie onderneemt, wordt deze wijziging doorgevoerd in de virtual DOM. Direct daarna wordt de virtual DOM vergeleken met de real DOM. De verschillen tussen de content in de virtual en real DOM kunnen op deze manier worden vastgesteld. Nu de verschillen duidelijk zijn, worden alleen de elementen waar iets aan veranderd is geüpdatet in de real DOM, wat dus betekent dat de pagina niet helemaal opnieuw opgebouwd hoeft te worden, alleen de elementen waar wijzigingen in zijn doorgevoerd.
 
-React is ook open source, wat inhoud dat iedereen de code van React kan bekijken en hier bugs aan kan geven. Zo worden fouten sneller ontdekt en opgelost, wat voor een stabieler framework zorgt.
+* React is ook open source, wat inhoud dat iedereen de code van React kan bekijken en hier bugs aan kan geven. Zo worden fouten sneller ontdekt en opgelost, wat voor een stabieler framework zorgt.
 
-React heeft een neerwaartse data flow. Dit houd in dat data gemakkelijk naar een niveau lager (child) gestuurd kan worden, maar niet zo gemakkelijk naar een niveau hoger (parent). Dit zorgt ervoor dat je code stabiel is, en een verandering in een child niet zomaar de data van zijn parent aan past.
+* React heeft een neerwaartse data flow. Dit houd in dat data gemakkelijk naar een niveau lager (child) gestuurd kan worden, maar niet zo gemakkelijk naar een niveau hoger (parent). Dit zorgt ervoor dat je code stabiel is, en een verandering in een child niet zomaar de data van zijn parent aan past.
 
-Verder heeft React ook een grote user base. React is het meest gebruikte framework van dit moment, wat er voor zorgt dat er veel documentatie en uitleg te vinden is op het internet.
+* Verder heeft React ook een grote user base. React is het meest gebruikte framework van dit moment, wat er voor zorgt dat er veel documentatie en uitleg te vinden is op het internet.
 
 ### Wat zijn de nadelen van React?
-React, wordt in zijn totaliteit geladen wanneer een gebruiker jouw site bezoekt. Wanneer jij maar bepaalde onderdelen van React gebruikt, worden er dus ook onnodige bestanden opgehaald waardoor je site langzamer is dan wat mogelijk zou zijn. Sommige frameworks, zoals Svelte, laden alleen de onderdelen van Svelte in die daadwerkelijk gebruikt worden.
+* React, wordt in zijn totaliteit geladen wanneer een gebruiker jouw site bezoekt. Wanneer jij maar bepaalde onderdelen van React gebruikt, worden er dus ook onnodige bestanden opgehaald waardoor je site langzamer is dan wat mogelijk zou zijn. Sommige frameworks, zoals Svelte, laden alleen de onderdelen van Svelte in die daadwerkelijk gebruikt worden.
 
-React gebruikt ook JSX, wat eigenlijk een soort mix van JS en HTML is. Dit gebruikt een andere syntax dan HTML, waardoor je moeite moet doen om de HTML syntax die je in je hoofd hebt om te zetten naar de JSX syntax.
+* React gebruikt ook JSX, wat eigenlijk een soort mix van JS en HTML is. Dit gebruikt een andere syntax dan HTML, waardoor je moeite moet doen om de HTML syntax die je in je hoofd hebt om te zetten naar de JSX syntax.
 
-Verder zijn frameworks soms gewoon onnodig. Wanneer jij een simpele one-pager hebt waar weinig met dynamische data/interactie wordt gedaan, is het onnodig om een framework te gebruiken.
+* Verder zijn frameworks soms gewoon onnodig. Wanneer jij een simpele one-pager hebt waar weinig met dynamische data/interactie wordt gedaan, is het onnodig om een framework te gebruiken.
 
 ## Mijn ervaring met React
 In het begin had ik erg veel moeite met het begrijpen van React en de gebruikte syntax.

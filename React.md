@@ -50,6 +50,7 @@ Af en toe dacht ik: "NU begrijp ik het eindelijk" maar dit gevoel was meestal bi
 
 Wat ik fijn vond:
 * Het concept van herbruikbare componenten is heel chill
+* Er is veel informatie over React te vinden online
 * Het meegeven van props aan een component is simpel, en dit had ik ook redelijk snel door
 * De werking van frameworks in het algemeen vind ik fijn, het resultaat is een super snelle website/gebruikerservaring
 
@@ -59,3 +60,4 @@ Wat ik minder fijn vond:
 * Het nadenken in de bestandsstructuur van React kostte me heel veel moeite
 * Met het deployen van de code liep ik tegen vele errors aan, waardoor ik na 3 uur nogsteeds niets gedeployed heb (dit is niet perse een React probleem, maar ik liep er wel tegen aan).
 * De React community is heel groot, waardoor er online veel verschillende antwoorden zijn op 1 vraag. Hierdoor kon ik moeilijk bepalen wat nou de beste manier is om het probleem in kwestie op te lossen
+* Een vervolg op het vorige punt; React bestaat al behoorlijk lang en veel gebruikers weten al veel van React af. Sommige antwoorden op het internet gaan er van uit dat je React al goed kent. Als ik termen in oplossingen tegen kom die ik niet ken, moet ik die termen weer opzoeken. Zo kan een zoekopdracht voor een simpel probleem leiden tot een uur lang nieuwe termen proberen te begrijpen. Ik wil React zo goed mogelijk begrijpen.

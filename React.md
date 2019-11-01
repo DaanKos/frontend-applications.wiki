@@ -34,6 +34,8 @@ Door de opzet van frameworks wordt eigenlijk alle content van de website opgehaa
 
 * Verder heeft React ook een grote user base. React is het meest gebruikte framework van dit moment, wat er voor zorgt dat er veel documentatie en uitleg te vinden is op het internet.
 
+* De error messages zijn super duidelijk. Ze geven precies aan waar de fout zit en wat er fout gaat.
+
 ### Wat zijn de nadelen van React?
 * React, wordt in zijn totaliteit geladen wanneer een gebruiker jouw site bezoekt. Wanneer jij maar bepaalde onderdelen van React gebruikt, worden er dus ook onnodige bestanden opgehaald waardoor je site langzamer is dan wat mogelijk zou zijn. Sommige frameworks, zoals Svelte, laden alleen de onderdelen van Svelte in die daadwerkelijk gebruikt worden.
 

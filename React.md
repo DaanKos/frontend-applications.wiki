@@ -12,7 +12,8 @@ React is, net als andere frameworks, vooral bedoeld om single page (web)apps te 
 Bij React werk je met herbruikbare componenten, dit zijn stukjes code die je een keer schrijft, maar meerdere keren kunt gebruiken binnen je website.
 
 ### Hoe gebruik je React?
-Draai create-react-app in je CLI
+Draai create-react-app in je CLI.
+
 ```npm i create-react-app```
 
 Lees de [documentatie](https://reactjs.org/docs/getting-started.html).
@@ -41,6 +42,7 @@ Door de opzet van frameworks wordt eigenlijk alle content van de website opgehaa
 * Verder zijn frameworks soms gewoon onnodig. Wanneer jij een simpele one-pager hebt waar weinig met dynamische data/interactie wordt gedaan, is het onnodig om een framework te gebruiken.
 
 ## Mijn ervaring met React
-In het begin had ik erg veel moeite met het begrijpen van React en de gebruikte syntax.
-Er wordt geschreven in JSX, waardoor je sommige aangeleerde HTML standaarden niet kunt gebruiken.
-Eigenlijk viel het kwartje van hoe React precies werkt pas op de dag voor de beoordeling.
+Mijn ervaring met React kende pieken en dalen.
+De eerste week had ik ontzettend veel moeite met het begrijpen van React en wat het precies voor je doet.
+Ik heb in deze week vooral veel tutorials bekeken en simpele dingen geprobeerd.
+Af en toe dacht ik: "NU begrijp ik het eindelijk" maar dit gevoel was meestal binnen een half uur weer helemaal weg wanneer ik weer allerlei bugs kreeg.

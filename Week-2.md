@@ -91,4 +91,4 @@ Er zijn wel nog wat bugs aanwezig, deze krijg ik helaas niet opgelost voor de de
 * De styling is niet optimaal, wanneer het jaartal en de link (voor meer info over het object) zichtbaar worden is er geen soepele transitie zichtbaar.
 * Sommige objecten hebben het jaar van creatie in de titel staan, dit is een probleem van de data. Mochten er 2 objecten naast elkaar komen te staan waarbij het jaar van creatie in de titel staat, is de vraag erg simpel.
 
-De rest van de donderdag heb ik besteed aan het toevoegen van een uitleg pagina, info pagina en het verduidelijken van mijn READme en wiki.
+De rest van de donderdag heb ik besteed aan het toevoegen van een uitleg pagina, info pagina en het verduidelijken van mijn READme en wiki. Ook probeerde ik mijn applicatie te deployen, maar zonder succes. Ik hoop dat ik hier op vrijdag nog tijd voor heb.

@@ -45,4 +45,8 @@ Door de opzet van frameworks wordt eigenlijk alle content van de website opgehaa
 Mijn ervaring met React kende pieken en dalen.
 De eerste week had ik ontzettend veel moeite met het begrijpen van React en wat het precies voor je doet.
 Ik heb in deze week vooral veel tutorials bekeken en simpele dingen geprobeerd.
-Af en toe dacht ik: "NU begrijp ik het eindelijk" maar dit gevoel was meestal binnen een half uur weer helemaal weg wanneer ik weer allerlei bugs kreeg.
+Zelfs aan het einde van het project vind ik het werken met de JSX syntax erg onnatuurlijk omdat ik zo gewend ben aan plain HTML/JS/CSS.
+Af en toe dacht ik: "NU begrijp ik het eindelijk" maar dit gevoel was meestal binnen een half uur weer helemaal weg wanneer ik weer allerlei bugs kreeg...
+
+Wat ik fijn vond:
+* Het concept van herbruikbare componenten is heel chill

@@ -50,3 +50,10 @@ Af en toe dacht ik: "NU begrijp ik het eindelijk" maar dit gevoel was meestal bi
 
 Wat ik fijn vond:
 * Het concept van herbruikbare componenten is heel chill
+* Het meegeven van props aan een component is simpel, en dit had ik ook redelijk snel door
+* De werking van frameworks in het algemeen vind ik fijn, het resultaat is een super snelle website/gebruikerservaring
+
+Wat ik minder fijn vond:
+* Werken in JSX
+* Het nadenken in de bestandsstructuur van React kostte me heel veel moeite
+* Met het deployen van de code liep ik tegen vele errors aan, waardoor ik na 3 uur nogsteeds niets gedeployed heb (dit is niet perse een React probleem, maar ik liep er wel tegen aan).

@@ -58,3 +58,4 @@ Wat ik minder fijn vond:
 * Het kwartje over hoe je React moet gebruiken viel erg laat (dag voor beoordeling)
 * Het nadenken in de bestandsstructuur van React kostte me heel veel moeite
 * Met het deployen van de code liep ik tegen vele errors aan, waardoor ik na 3 uur nogsteeds niets gedeployed heb (dit is niet perse een React probleem, maar ik liep er wel tegen aan).
+* De React community is heel groot, waardoor er online veel verschillende antwoorden zijn op 1 vraag. Hierdoor kon ik moeilijk bepalen wat nou de beste manier is om het probleem in kwestie op te lossen

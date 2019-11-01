@@ -10,14 +10,23 @@ React is, net als andere frameworks, vooral bedoeld om single page (web)apps te 
 Bij React werk je met herbruikbare componenten, dit zijn stukjes code die je een keer schrijft, maar meerdere keren kunt gebruiken binnen je website.
 
 ### Waarom een framework?
-Frameworks zijn handig omdat het het maken van websites in theorie simpeler maakt.
-Door componenten te gebruiken, hoef je bepaalde stukken code maar 1 keer te schrijven en kun je deze eindeloos hergebruiken.
-Op deze manier kun je een gestructureerde site maken terwijl je tijd bespaard.
+Frameworks zijn handig omdat het het maken van websites en voornamelijk web apps in theorie simpeler en gestructureerder maakt.
+Vooral wanneer je werkt met dynamische data en interactie, is het gebruik van een framework handig.
+In frameworks kun je gebruik maken van componenten, dit zijn stukjes code die je vaker kunt laten terugkomen in je website terwijl je ze maar een keer hoeft te schrijven.
+Een framework versimpelt het proces van het weergeven van data in de DOM, zo kun je de content op de pagina laten veranderen zonder dat hier een refresh voor nodig is.
+Door de opzet van frameworks wordt eigenlijk alle content van de website opgehaald zonder dat je hiervoor naar een andere pagina hoeft te navigeren. De content is er dus al, en wordt alleen verborgen of getoond, wat er voor zorgt dat je website of web app erg snel aanvoelt voor de gebruiker.
 
-### Wat zijn de nadelen van een framework/react?
-De meeste frameworks, dus ook React, worden in hun totaliteit geladen wanneer een gebruiker jouw site bezoekt. Wanneer jij maar bepaalde onderdelen van dat framework gebruikt, worden er dus ook onnodige bestanden opgehaald wat jouw site langzamer maakt. Sommige frameworks, zoals Svelte, laden alleen de onderdelen van Svelte in die daadwerkelijk gebruikt worden.
+### Wat zijn de voordelen van React?
+React maakt gebruik van een virtual DOM en een real DOM. De virtual DOM is een kopie van de real DOM. Wanneer er iets veranderen moet binnen de pagina, bijv. omdat er nieuwe data wordt ontvangen of de gebruiker een actie onderneemt, wordt deze wijziging doorgevoerd in de virtual DOM. Direct daarna wordt de virtual DOM vergeleken met de real DOM. De verschillen tussen de content in de virtual en real DOM kunnen op deze manier worden vastgesteld. Nu de verschillen duidelijk zijn, worden alleen de elementen waar iets aan veranderd is geüpdatet in de real DOM, wat dus betekent dat de pagina niet helemaal opnieuw opgebouwd hoeft te worden, alleen de elementen waar wijzigingen in zijn doorgevoerd.
+
+Verder heeft React ook een grote user base. React is het meest gebruikte framework van dit moment, wat er voor zorgt dat er veel documentatie en uitleg te vinden is op het internet.
+
+### Wat zijn de nadelen van React?
+React, wordt in zijn totaliteit geladen wanneer een gebruiker jouw site bezoekt. Wanneer jij maar bepaalde onderdelen van React gebruikt, worden er dus ook onnodige bestanden opgehaald waardoor je site langzamer is dan wat mogelijk zou zijn. Sommige frameworks, zoals Svelte, laden alleen de onderdelen van Svelte in die daadwerkelijk gebruikt worden.
+
 Verder zijn frameworks soms gewoon onnodig. Wanneer jij een simpele one-pager hebt waar weinig met dynamische data/interactie wordt gedaan, is het onnodig om een framework te gebruiken.
 
 ## Mijn ervaring met React
 In het begin had ik erg veel moeite met het begrijpen van React en de gebruikte syntax.
 Er wordt geschreven in JSX, waardoor je sommige aangeleerde HTML standaarden niet kunt gebruiken.
+Eigenlijk viel het kwartje van hoe React precies werkt pas op de dag voor de beoordeling.

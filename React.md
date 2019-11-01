@@ -1,7 +1,5 @@
 # React
 
-gebruik, jouw ervaringen
-
 Voor dit project heb ik gebruik gemaakt van het React framework.
 
 ### Wat is React?
@@ -12,6 +10,12 @@ React is ontwikkeld door Facebook, omdat ze een behoefte hadden voor een framewo
 React is, net als andere frameworks, vooral bedoeld om single page (web)apps te maken waarbij er data wordt ingeladen vanuit een externe bron, zoals bijvoorbeeld een API.
 
 Bij React werk je met herbruikbare componenten, dit zijn stukjes code die je een keer schrijft, maar meerdere keren kunt gebruiken binnen je website.
+
+### Hoe gebruik je React?
+Draai create-react-app in je CLI
+```npm i create-react-app```
+
+Lees de [documentatie](https://reactjs.org/docs/getting-started.html).
 
 ### Waarom een framework?
 Frameworks zijn handig omdat het het maken van websites en voornamelijk web apps simpeler en sneller maakt. Ook houd je er een gestructureerde bestanden indeling aan over.

@@ -50,7 +50,7 @@ Af en toe dacht ik: "NU begrijp ik het eindelijk" maar dit gevoel was meestal bi
 
 Wat ik fijn vond:
 * Het concept van herbruikbare componenten is heel chill
-* Er is veel informatie over React te vinden online
+* Er is veel informatie over React te vinden op het internet
 * Het meegeven van props aan een component is simpel, en dit had ik ook redelijk snel door
 * De werking van frameworks in het algemeen vind ik fijn, het resultaat is een super snelle website/gebruikerservaring
 
